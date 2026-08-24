@@ -1,8 +1,8 @@
-# Web3 monitoring
+## Web3 monitoring
 
 Three monitor types for EVM chains. They **read** public state. They do not hold a private key and they never send a transaction.
 
-## Networks first
+### Networks first
 
 **Settings → Web3 Networks.** A network is a name plus an RPC URL. Saving it asks the endpoint for its chain ID and stores that, so a later check can tell if the URL started serving a different chain.
 
@@ -12,7 +12,7 @@ Ethereum JSON-RPC only: Ethereum, Polygon, BSC, Arbitrum, Optimism, Base, testne
 
 Then add a monitor and pick the network.
 
-## Balance
+### Balance
 
 **Web3 Balance.** Watches one address.
 
@@ -22,11 +22,11 @@ Then add a monitor and pick the network.
 
 Amounts are compared as integers. Type the threshold as a decimal string (`0.05`); do not rely on floating-point. A `Number` cannot represent 18-decimal wei exactly, which is how a drained account can look funded.
 
-## RPC health
+### RPC health
 
 **Web3 RPC Health.** The node answering is not enough. If the newest block is older than **Maximum Block Age** (seconds; default 120), the monitor goes down. That is the stale-but-still-serving case.
 
-## Contract value
+### Contract value
 
 **Web3 Contract Value.** One `eth_call` per check, then compare one decoded word to a threshold.
 
