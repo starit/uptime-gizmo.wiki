@@ -4,7 +4,7 @@ Welcome to the uptime-gizmo wiki!
 
 Uptime Gizmo is a fork of [Uptime Kuma](https://github.com/louislam/uptime-kuma). HTTP checks, notifications, status pages, and the rest of Kuma still work. This wiki covers **what the fork added**, and only what works today.
 
-Planned work is in the [Roadmap](../../ROADMAP.md), not here.
+Planned work is in the [Roadmap](https://github.com/starit/uptime-gizmo/blob/main/ROADMAP.md), not here.
 
 | Feature | What it is for |
 | --- | --- |
