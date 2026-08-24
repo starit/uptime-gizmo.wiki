@@ -8,11 +8,11 @@ Planned work is in the [Roadmap](../../ROADMAP.md), not here.
 
 | Feature | What it is for |
 | --- | --- |
-| [REST API](rest-api.md) | Scripts and agents talk to the instance over HTTP |
-| [MCP and agent skills](mcp-and-agents.md) | An AI client can ask what is down, and optionally create monitors |
-| [Web3 monitoring](web3-monitoring.md) | Watch balances, RPC freshness, and one value from a contract |
-| [Themes](themes.md) | Shared palettes, including ones generated from a description |
-| [Multiple logins](multiple-logins.md) | Separate passwords for the same instance |
-| [Public status page](status-page.md) | The public page was rebuilt; overall status leads |
+| [REST API](rest-api) | Scripts and agents talk to the instance over HTTP |
+| [MCP and agent skills](mcp-and-agents) | An AI client can ask what is down, and optionally create monitors |
+| [Web3 monitoring](web3-monitoring) | Watch balances, RPC freshness, and one value from a contract |
+| [Themes](themes) | Shared palettes, including ones generated from a description |
+| [Multiple logins](multiple-logins) | Separate passwords for the same instance |
+| [Public status page](status-page) | The public page was rebuilt; overall status leads |
 
 Install and backup stay in the [README](../../README.md).
