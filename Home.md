@@ -16,3 +16,7 @@ Planned work is in the [Roadmap](../../ROADMAP.md), not here.
 | [Public status page](status-page) | The public page was rebuilt; overall status leads |
 
 Install and backup stay in the [README](../../README.md).
+
+## Look
+
+[Screenshots](https://github.com/starit/uptime-gizmo/tree/main/docs/wiki)
